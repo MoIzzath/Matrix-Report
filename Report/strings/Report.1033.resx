@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="2" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <data name="ITComponentFramework_Display_Key" xml:space="preserve">
+    <value>matrixreportview</value>
+  </data>
+  <data name="ITComponentFramework_Desc_Key" xml:space="preserve">
+    <value>matrixreportview - view and filter records by row and column categories.</value>
+  </data>
+  <data name="DataSet_Display_Key" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="DataSet_Desc_Key" xml:space="preserve">
+    <value>Connect your Dataverse table (e.g. IT Component). In the data configuration, add at least two columns (fields) to use as Y-axis (rows) and X-axis (columns).</value>
+  </data>
+  <data name="BusinessCapabilityDataSet_Display_Key" xml:space="preserve">
+    <value>Business Capability data</value>
+  </data>
+  <data name="BusinessCapabilityDataSet_Desc_Key" xml:space="preserve">
+    <value>Optional dataset for Business Capability matrix view.</value>
+  </data>
+  <data name="ContractDataSet_Display_Key" xml:space="preserve">
+    <value>Contract data</value>
+  </data>
+  <data name="ContractDataSet_Desc_Key" xml:space="preserve">
+    <value>Optional dataset for Contract matrix view.</value>
+  </data>
+  <data name="DataObjectDataSet_Display_Key" xml:space="preserve">
+    <value>Data Object data</value>
+  </data>
+  <data name="DataObjectDataSet_Desc_Key" xml:space="preserve">
+    <value>Optional dataset for Data Object matrix view.</value>
+  </data>
+  <data name="ITComponentDataSet_Display_Key" xml:space="preserve">
+    <value>IT Component data</value>
+  </data>
+  <data name="ITComponentDataSet_Desc_Key" xml:space="preserve">
+    <value>Optional dataset for IT Component matrix view.</value>
+  </data>
+  <data name="OrganisationDataSet_Display_Key" xml:space="preserve">
+    <value>Organisation data</value>
+  </data>
+  <data name="OrganisationDataSet_Desc_Key" xml:space="preserve">
+    <value>Optional dataset for Organisation matrix view.</value>
+  </data>
+  <data name="MatrixKey_Display_Key" xml:space="preserve">
+    <value>Matrix key</value>
+  </data>
+  <data name="MatrixKey_Desc_Key" xml:space="preserve">
+    <value>Optional default matrix card key to open on load.</value>
+  </data>
+  <data name="ReportId_Display_Key" xml:space="preserve">
+    <value>Report record id</value>
+  </data>
+  <data name="ReportId_Desc_Key" xml:space="preserve">
+    <value>Optional report list record id for loading and saving configuration.</value>
+  </data>
+  <data name="PageType_Display_Key" xml:space="preserve">
+    <value>Page type</value>
+  </data>
+  <data name="PageType_Desc_Key" xml:space="preserve">
+    <value>Choose whether this component is a selector page or a report page.</value>
+  </data>
+  <data name="PageType_Selector" xml:space="preserve">
+    <value>Selector</value>
+  </data>
+  <data name="PageType_Report" xml:space="preserve">
+    <value>Report</value>
+  </data>
+  <data name="LayoutMode_Display_Key" xml:space="preserve">
+    <value>Layout mode</value>
+  </data>
+  <data name="LayoutMode_Desc_Key" xml:space="preserve">
+    <value>Default layout: Rolled-up (count) or Stacked (list of records). You can also toggle at runtime with the Layout Mode button.</value>
+  </data>
+  <data name="LayoutMode_RolledUp" xml:space="preserve">
+    <value>Rolled-up</value>
+  </data>
+  <data name="LayoutMode_Stacked" xml:space="preserve">
+    <value>Stacked</value>
+  </data>
+  <data name="DisplayColumn_Display_Key" xml:space="preserve">
+    <value>Display column</value>
+  </data>
+  <data name="DisplayColumn_Desc_Key" xml:space="preserve">
+    <value>In Stacked view, which column to show for each record (e.g. primary name). Leave blank to use the first text column.</value>
+  </data>
+  <data name="ViewChoiceOrder_Display_Key" xml:space="preserve">
+    <value>View choice order (legend)</value>
+  </data>
+  <data name="ViewChoiceOrder_Desc_Key" xml:space="preserve">
+    <value>Optional: comma or newline-separated list of View column choice display names. When set, the legend shows all these values with colors even if no records (e.g. Appropriate, Insufficient, Perfect, Unreasonable, (Blank)).</value>
+  </data>
+  <data name="ApplicationDisplay_Display_Key" xml:space="preserve"><value>Application display field</value></data>
+  <data name="ApplicationDisplay_Desc_Key" xml:space="preserve"><value>Bind application name field (e.g. ax_name).</value></data>
+  <data name="ApplicationYAxis_Display_Key" xml:space="preserve"><value>Application Y-axis field</value></data>
+  <data name="ApplicationYAxis_Desc_Key" xml:space="preserve"><value>Bind application Y-axis choice field (e.g. ax_functionalfit).</value></data>
+  <data name="ApplicationXAxis_Display_Key" xml:space="preserve"><value>Application X-axis field</value></data>
+  <data name="ApplicationXAxis_Desc_Key" xml:space="preserve"><value>Bind application X-axis choice field (e.g. ax_technicalfit).</value></data>
+  <data name="ApplicationView_Display_Key" xml:space="preserve"><value>Application view field</value></data>
+  <data name="ApplicationView_Desc_Key" xml:space="preserve"><value>Bind application view/legend field (e.g. ax_lifecyclestatus).</value></data>
+
+  <data name="BusinessCapabilityDisplay_Display_Key" xml:space="preserve"><value>Business Capability display field</value></data>
+  <data name="BusinessCapabilityDisplay_Desc_Key" xml:space="preserve"><value>Bind business capability name field (e.g. ax_businesscapability1).</value></data>
+  <data name="BusinessCapabilityYAxis_Display_Key" xml:space="preserve"><value>Business Capability Y-axis field</value></data>
+  <data name="BusinessCapabilityYAxis_Desc_Key" xml:space="preserve"><value>Bind business capability Y-axis field (e.g. ax_currentmaturity).</value></data>
+  <data name="BusinessCapabilityXAxis_Display_Key" xml:space="preserve"><value>Business Capability X-axis field</value></data>
+  <data name="BusinessCapabilityXAxis_Desc_Key" xml:space="preserve"><value>Bind business capability X-axis field (e.g. ax_targetmaturity).</value></data>
+  <data name="BusinessCapabilityView_Display_Key" xml:space="preserve"><value>Business Capability view field</value></data>
+  <data name="BusinessCapabilityView_Desc_Key" xml:space="preserve"><value>Bind business capability view field (e.g. ax_lifecyclestatus).</value></data>
+
+  <data name="ContractDisplay_Display_Key" xml:space="preserve"><value>Contract display field</value></data>
+  <data name="ContractDisplay_Desc_Key" xml:space="preserve"><value>Bind contract name field (e.g. ax_contractname).</value></data>
+  <data name="ContractYAxis_Display_Key" xml:space="preserve"><value>Contract Y-axis field</value></data>
+  <data name="ContractYAxis_Desc_Key" xml:space="preserve"><value>Bind contract Y-axis field (e.g. ax_contractstatus).</value></data>
+  <data name="ContractXAxis_Display_Key" xml:space="preserve"><value>Contract X-axis field</value></data>
+  <data name="ContractXAxis_Desc_Key" xml:space="preserve"><value>Bind contract X-axis field (e.g. ax_productcategory).</value></data>
+  <data name="ContractView_Display_Key" xml:space="preserve"><value>Contract view field</value></data>
+  <data name="ContractView_Desc_Key" xml:space="preserve"><value>Bind contract view field (e.g. ax_autorenewal).</value></data>
+
+  <data name="DataObjectDisplay_Display_Key" xml:space="preserve"><value>Data Object display field</value></data>
+  <data name="DataObjectDisplay_Desc_Key" xml:space="preserve"><value>Bind data object name field (e.g. ax_dataobjectname).</value></data>
+  <data name="DataObjectYAxis_Display_Key" xml:space="preserve"><value>Data Object Y-axis field</value></data>
+  <data name="DataObjectYAxis_Desc_Key" xml:space="preserve"><value>Bind data object Y-axis field (e.g. ax_dataclassification).</value></data>
+  <data name="DataObjectXAxis_Display_Key" xml:space="preserve"><value>Data Object X-axis field</value></data>
+  <data name="DataObjectXAxis_Desc_Key" xml:space="preserve"><value>Bind data object X-axis field (e.g. ax_alias).</value></data>
+  <data name="DataObjectView_Display_Key" xml:space="preserve"><value>Data Object view field</value></data>
+  <data name="DataObjectView_Desc_Key" xml:space="preserve"><value>Bind data object view field (e.g. ax_dataclassification).</value></data>
+
+  <data name="ITComponentDisplay_Display_Key" xml:space="preserve"><value>IT Component display field</value></data>
+  <data name="ITComponentDisplay_Desc_Key" xml:space="preserve"><value>Bind IT component name field (e.g. ax_itcomponentname).</value></data>
+  <data name="ITComponentYAxis_Display_Key" xml:space="preserve"><value>IT Component Y-axis field</value></data>
+  <data name="ITComponentYAxis_Desc_Key" xml:space="preserve"><value>Bind IT component Y-axis field (e.g. ax_technicalfit).</value></data>
+  <data name="ITComponentXAxis_Display_Key" xml:space="preserve"><value>IT Component X-axis field</value></data>
+  <data name="ITComponentXAxis_Desc_Key" xml:space="preserve"><value>Bind IT component X-axis field (e.g. ax_timeclassification).</value></data>
+  <data name="ITComponentView_Display_Key" xml:space="preserve"><value>IT Component view field</value></data>
+  <data name="ITComponentView_Desc_Key" xml:space="preserve"><value>Bind IT component view field (e.g. ax_ssostatus).</value></data>
+
+  <data name="OrganisationDisplay_Display_Key" xml:space="preserve"><value>Organisation display field</value></data>
+  <data name="OrganisationDisplay_Desc_Key" xml:space="preserve"><value>Bind organisation name field (e.g. ax_organisationname).</value></data>
+  <data name="OrganisationYAxis_Display_Key" xml:space="preserve"><value>Organisation Y-axis field</value></data>
+  <data name="OrganisationYAxis_Desc_Key" xml:space="preserve"><value>Bind organisation Y-axis field (e.g. ax_subtype).</value></data>
+  <data name="OrganisationXAxis_Display_Key" xml:space="preserve"><value>Organisation X-axis field</value></data>
+  <data name="OrganisationXAxis_Desc_Key" xml:space="preserve"><value>Bind organisation X-axis field (e.g. ax_country).</value></data>
+  <data name="OrganisationView_Display_Key" xml:space="preserve"><value>Organisation view field</value></data>
+  <data name="OrganisationView_Desc_Key" xml:space="preserve"><value>Bind organisation view field (e.g. ax_party).</value></data>
+</root>
+
